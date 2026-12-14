@@ -179,3 +179,15 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Datasets, Indices & Local LLM Cache
+data/raw/*
+data/indices/*
+data/cache/*
+!data/raw/.gitkeep
+!data/indices/.gitkeep
+!data/cache/.gitkeep
+
+# Generated benchmark artifacts (keep .gitkeep)
+results/*
+!results/.gitkeep
